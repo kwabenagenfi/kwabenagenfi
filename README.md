@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:062e1f,50:0b5d3b,100:00c853&height=230&section=header&text=Kobe%20Kwabena%20Genfi&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Founder%20of%20Phomin%20%7C%20Software%20%7C%20Inference%20%7C%20Robotics&descAlignY=55&descSize=18" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:062e1f,50:0b5d3b,100:00c853&height=230&section=header&text=Kobe%20Kwabena%20Genfi&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Founder%20of%20Phomin%20%7C%20LLM%20Inference%20%7C%20Robotics%20%7C%20Logistics%20AI&descAlignY=55&descSize=18" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kobe-kwabeha-genfi-a547182a3)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kwabenagenfi)
@@ -8,32 +8,48 @@
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/KobeKGenfi)
 [![Website](https://img.shields.io/badge/Website-00c853?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kwabehagenfi.com)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00C853&center=true&vCenter=true&width=700&lines=Building+Phomin+%E2%80%94+Pho+in+minutes;Learning+inference%2C+C%2B%2B+%26+CUDA;Shipping+web%2C+mobile+%26+AI+systems" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00C853&center=true&vCenter=true&width=700&lines=Building+Phomin+%E2%80%94+Pho+in+minutes;2027%3A+LLM+token+optimization+%26+robotic+ML+inference;Aiming+for+Level+4+autonomy+with+Mino;Optimizing+delivery+%26+logistics+algorithms" />
+
+</div>
+
+<div align="center">
+
+<img src="assets/apple-music.svg" alt="Apple Music — now playing and last five songs" width="760" />
 
 </div>
 
 ## ⚙️ About
 
-Founder of **Phomin**, building food-delivery software, customer/runner/merchant apps, AI contact systems, and the road toward Mino delivery robotics.
+Founder of **Phomin** — building an AI-native food-delivery company where software, inference, robotics, and logistics compound into one system.
+
+**My 2027 focus at Phomin:**
+- **LLM token optimization** — getting more intelligence per token, per millisecond, and per watt
+- **Robotic ML inference** — fast, efficient on-device/edge inference for real-world robots
+- **Level 4 autonomy for Mino** — Phomin's delivery bot, built toward driverless delivery in defined operating areas
+- **Delivery & logistics algorithms** — dispatch, routing, batching, and ETA systems that maximize speed, reliability, and margin per order
+
+I build from zero and ship end-to-end: product, mobile/web apps, APIs, AI systems, and the operational playbook behind them. Open to conversations with teams, partners, and acquirers building the future of autonomous logistics, inference infrastructure, and applied AI.
 
 ```
-🔭  Currently working on   — Phomin: phomin.com, customer app, runner app, merchant portal
-🌱  Currently learning     — Inference engineering, PyTorch, C++ & CUDA
-🧠  Focused on             — LLMs, performance, automation & full-stack product engineering
-💬  Ask me about           — Phomin, TypeScript, Python, Next.js, Expo & building from zero
+🔭  2027 focus             — LLM token optimization · robotic ML inference · Level 4 Mino autonomy · logistics algorithms
+🚀  Currently building     — Phomin: customer app, runner app, merchant portal, dispatch & Mino robotics
+🧠  Core interests         — Inference engineering, PyTorch, C++, CUDA, autonomy & optimization
+💬  Ask me about           — Phomin, applied AI, TypeScript, Python, Next.js, Expo & building from zero
+🤝  Open to                — Strategic partnerships, technical roles & acquisition conversations
 📍  Based in               — San Francisco
 ```
 
 ## 🧠 Focus Areas
 
-| **Phomin** Customer, runner & merchant products; dispatch and delivery operations | **AI / Inference** LLM systems, inference labs, PyTorch, C++ & CUDA learning | **Full-Stack Engineering** TypeScript, Python, Next.js, React, Expo, APIs & cloud |
+| **LLM Token Optimization** More intelligence per token, millisecond & watt; KV cache, batching, precision, decoding | **Robotic ML Inference** Edge inference for Mino: perception, planning & control under real latency/power limits | **Level 4 Autonomy** Driverless delivery in defined areas — simulation, safety cases & fleet operations |
 |---|---|---|
+| **Logistics Algorithms** Dispatch, routing, batching, ETA & contribution-per-order optimization | **Phomin Product** Customer, runner & merchant apps; checkout, payments & live dispatch | **Full-Stack Engineering** TypeScript, Python, Next.js, React, Expo, APIs & cloud |
 
 ## 🚀 Building
 
-| **Phomin** Pho in minutes. More than pho. `TypeScript` `Next.js` `Expo` `Python` | **Mino / Minoverse** Delivery-robot research, CAD, firmware & simulation — private while in development `Robotics` `CAD` `AI` |
+| **Phomin** Pho in minutes. More than pho. AI-native delivery, built to scale city by city. `TypeScript` `Next.js` `Expo` `Python` | **Mino / Minoverse** Delivery-bot autonomy, CAD, firmware & simulation — private while in development `Robotics` `ML Inference` `AI` |
 |---|---|
-| **Inference Labs** Learning how models run fast: decoding, KV cache, latency, precision & batching `PyTorch` `C++` `CUDA` | **Fomena** Where I learned to ship real web, portal & mobile systems `Next.js` `Expo` `AWS` |
+| **Inference Labs** How models run fast: token optimization, decoding, KV cache, latency, precision & batching `PyTorch` `C++` `CUDA` | **Fomena** Where I learned to ship real web, portal & mobile systems end-to-end `Next.js` `Expo` `AWS` |
 
 ## 🛠️ Tech Stack & Tools
 
@@ -48,7 +64,7 @@ Founder of **Phomin**, building food-delivery software, customer/runner/merchant
 
 <img src="https://skillicons.dev/icons?i=py,nodejs,express,postgres,redis,docker&theme=dark" />
 
-### 🤖 AI / ML & Inference — Learning
+### 🤖 AI / ML & Inference
 
 <img src="https://skillicons.dev/icons?i=pytorch,cpp,python&theme=dark" />
 
