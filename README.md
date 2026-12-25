@@ -23,7 +23,7 @@
 Founder of **Phomin** — building an AI-native food-delivery company where software, inference, robotics, and logistics compound into one system.
 
 **My 2027 focus at Phomin:**
-- **LLM token optimization** — getting more intelligence per token, per millisecond, and per watt
+- **LLM token optimization** — teaching models to reach the right answer in fewer tokens: shorter reasoning, lower cost, faster replies
 - **Robotic ML inference** — fast, efficient on-device/edge inference for real-world robots
 - **Level 4 autonomy for Mino** — Phomin's delivery bot, built toward driverless delivery in defined operating areas
 - **Delivery & logistics algorithms** — dispatch, routing, batching, and ETA systems that maximize speed, reliability, and margin per order
@@ -41,7 +41,7 @@ I build from zero and ship end-to-end: product, mobile/web apps, APIs, AI system
 
 ## 🧠 Focus Areas
 
-| **LLM Token Optimization** More intelligence per token, millisecond & watt; KV cache, batching, precision, decoding | **Robotic ML Inference** Edge inference for Mino: perception, planning & control under real latency/power limits | **Level 4 Autonomy** Driverless delivery in defined areas — simulation, safety cases & fleet operations |
+| **LLM Token Optimization** Fewer tokens to the right answer — KV cache, batching, precision & decoding, measured on real workloads | **Robotic ML Inference** Edge inference for Mino: perception, planning & control under real latency/power limits | **Level 4 Autonomy** Driverless delivery in defined areas — simulation, safety cases & fleet operations |
 |---|---|---|
 | **Logistics Algorithms** Dispatch, routing, batching, ETA & contribution-per-order optimization | **Phomin Product** Customer, runner & merchant apps; checkout, payments & live dispatch | **Full-Stack Engineering** TypeScript, Python, Next.js, React, Expo, APIs & cloud |
 
