@@ -39,17 +39,31 @@ I build from zero and ship end-to-end: product, mobile/web apps, APIs, AI system
 📍  Based in               — San Francisco
 ```
 
+## 🚀 Projects
+
+1. **Mino Robot** — Phomin's delivery robot: LiDAR sensing, four hub wheels, heated sealed cargo, built toward Level 4 autonomy in defined operating areas. `Robotics` `ML Inference`
+2. **Dispatch/Logistics** — Dispatch, routing, batching, and ETA algorithms for Phomin, grounded in 4,500 deliveries completed by myself in 2026. `Logistics Algorithms` `Optimization`
+3. **iMessage Instinct Agent** — Phomin's iMessage contact/dietary customer agent, built as a direct Instinct competitor with guardrails mapped before scale. `LLM Agent` `iMessage`
+4. **Inference Labs** — Result of the agent + LLM work: token optimization, KV cache, decoding, batching, precision, and p99 latency labs — [github.com/kwabenagenfi/inference-labs](https://github.com/kwabenagenfi/inference-labs). `PyTorch` `C++` `CUDA`
+5. **College Radio** — Playlist converter (Apple Music ↔ Spotify), local-event discovery & ticketing — [github.com/kwabenagenfi/College-Radio](https://github.com/kwabenagenfi/College-Radio). `React Native` `Python`
+6. **ANIM** — CTO/co-founder, sports-recruiting platform: athlete progress-tracking and ANIM Scout recruiter feed, leading a team of 4. `React Native` `FastAPI` `PostgreSQL`
+
+## 📌 Pinned Proof & Highlights
+
+| Highlight | Proof |
+|---|---|
+| **Walmart Global Tech — API Infrastructure** | API infrastructure engineering at Walmart Global Tech |
+| **Phomin** | Founder — **4,500 deliveries in 2026** building AI-native food delivery |
+| **Inference Labs** | LLM inference research & experiments — [github.com/kwabenagenfi/inference-labs](https://github.com/kwabenagenfi/inference-labs) |
+| **Macfolio** | macOS-style portfolio experience — [github.com/kwabenagenfi/Macfolio](https://github.com/kwabenagenfi/Macfolio) |
+| **Personal site** | [kwabehagenfi.com](https://kwabehagenfi.com) |
+| **College Radio** | Music playlist converter (Apple Music ↔ Spotify), local-event discovery & ticketing — [github.com/kwabenagenfi/College-Radio](https://github.com/kwabenagenfi/College-Radio) |
+
 ## 🧠 Focus Areas
 
 | **LLM Token Optimization** Fewer tokens to the right answer — KV cache, batching, precision & decoding, measured on real workloads | **Robotic ML Inference** Edge inference for Mino: perception, planning & control under real latency/power limits | **Level 4 Autonomy** Driverless delivery in defined areas — simulation, safety cases & fleet operations |
 |---|---|---|
 | **Logistics Algorithms** Dispatch, routing, batching, ETA & contribution-per-order optimization | **Phomin Product** Customer, runner & merchant apps; checkout, payments & live dispatch | **Full-Stack Engineering** TypeScript, Python, Next.js, React, Expo, APIs & cloud |
-
-## 🚀 Building
-
-| **Phomin** Pho in minutes. More than pho. AI-native delivery, built to scale city by city. `TypeScript` `Next.js` `Expo` `Python` | **Mino / Minoverse** Delivery-bot autonomy, CAD, firmware & simulation — private while in development `Robotics` `ML Inference` `AI` |
-|---|---|
-| **Inference Labs** How models run fast: token optimization, decoding, KV cache, latency, precision & batching `PyTorch` `C++` `CUDA` | **Fomena** Where I learned to ship real web, portal & mobile systems end-to-end `Next.js` `Expo` `AWS` |
 
 ## 🛠️ Tech Stack & Tools
 
