@@ -14,6 +14,8 @@
 
 <div align="center">
 
+<a href="https://kwabehagenfi.com/#ask-kobe"><img src="assets/ask-kobe.svg" alt="Ask Kobe — chatbot, 81 questions answered" width="760" /></a>
+
 <img src="assets/apple-music.svg" alt="Apple Music — now playing and last five songs" width="760" />
 
 </div>
