@@ -101,6 +101,21 @@ I build from zero and ship end-to-end: product, mobile/web apps, APIs, AI system
 
 <img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode&theme=dark" />
 
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kwabenagenfi&theme=tokyonight" alt="Kobe Kwabena Genfi GitHub profile details" />
+<img src="https://streak-stats.demolab.com?user=kwabenagenfi&theme=tokyonight&hide_border=true&timezone=America%2FLos_Angeles" alt="Kobe Kwabena Genfi GitHub streak, America/Los_Angeles" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kwabenagenfi&theme=tokyonight" alt="Most commit language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kwabenagenfi&theme=tokyonight" alt="Repos per language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kwabenagenfi&theme=tokyonight&utcOffset=-8" alt="Productive time, UTC-8" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kwabenagenfi&theme=tokyo-night&hide_border=true&area=true&custom_title=Kobe%20Kwabena%20Genfi%27s%20Contribution%20Graph" alt="Kobe Kwabena Genfi contribution graph" width="100%" />
+
+</div>
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c853,50:0b5d3b,100:062e1f&height=120&section=footer&animation=twinkling" />
