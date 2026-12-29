@@ -14,7 +14,7 @@
 
 <div align="center">
 
-<a href="https://kwabehagenfi.com/#ask-kobe"><img src="assets/ask-kobe.svg" alt="Ask Kobe — chatbot, 81 questions answered" width="760" /></a>
+<a href="https://kwabehagenfi.com/#ask-kobe"><img src="assets/ask-kobe.svg" alt="Ask Kobe — chatbot, 112 questions answered" width="760" /></a>
 
 <img src="assets/apple-music.svg" alt="Apple Music — now playing and last five songs" width="760" />
 
@@ -100,23 +100,6 @@ I build from zero and ship end-to-end: product, mobile/web apps, APIs, AI system
 ### ☁️ Cloud & DevOps
 
 <img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode&theme=dark" />
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=kwabenagenfi&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=tokyonight&bg_color=0d1117&title_color=00c853&icon_color=00c853" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kwabenagenfi&hide_border=true&layout=compact&theme=tokyonight&bg_color=0d1117&title_color=00c853" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kwabenagenfi&theme=tokyonight&hide_border=true&background=0d1117&ring=00c853&fire=00c853&currStreakLabel=00c853" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kwabenagenfi&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00c853&line=00c853&point=ffffff" />
-
-</div>
-
-## 🏆 Achievements
-
-> GitHub achievement badges appear automatically on my profile as I earn them.
 
 <div align="center">
 
