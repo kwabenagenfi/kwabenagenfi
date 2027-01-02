@@ -50,9 +50,7 @@ I build from zero and ship end-to-end: product, mobile/web apps, APIs, AI system
 5. **College Radio** — Playlist converter (Apple Music ↔ Spotify), local-event discovery & ticketing — [github.com/kwabenagenfi/College-Radio](https://github.com/kwabenagenfi/College-Radio). `React Native` `Python`
 6. **ANIM** — CTO/co-founder, sports-recruiting platform: athlete progress-tracking and ANIM Scout recruiter feed, leading a team of 4. `React Native` `FastAPI` `PostgreSQL`
 
-## 📌 Pinned Proof & Highlights
 
-| Highlight | Proof |
 |---|---|
 | **Walmart Global Tech — API Infrastructure** | API infrastructure engineering at Walmart Global Tech |
 | **Phomin** | Founder — **4,500 deliveries in 2026** building AI-native food delivery |
